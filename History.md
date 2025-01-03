@@ -9,3 +9,5 @@
 [GGN-5: update project documentation](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/5) - Done
 
 [GGN-6: clean up questions repository](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/6) - Done
+
+[GGN-7: use fixed runner for pipelines](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/11)
