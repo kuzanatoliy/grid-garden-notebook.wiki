@@ -10,4 +10,4 @@
 
 [GGN-6: clean up questions repository](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/6) - Done
 
-[GGN-7: use fixed runner for pipelines](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/11)
+[GGN-7: use fixed runner for pipelines](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/11) - Done
